@@ -839,7 +839,7 @@ function runSelfTests(){
   t('2030 support',()=>{if(CURRICULUM_SUPPORT_END!=='2030-12-31')throw new Error('support')});
   return {ok:tests.every(x=>x.ok),tests};
 }
-window.__BEYOND_TEST__={runSelfTests,generateBI,generateF,getLesson,getBasicTracks,getInterTracks,lookupTextbook,findFAudio,biPlan,biUnitDays,foundationPlan,foundationMaxDays,foundationLastFriday,shootingTask,shootingLinks,scheduleRange,getWorklogText};
+window.__BEYOND_TEST__={runSelfTests,generateBI,generateF,getLesson,biPlan,biUnitDays,foundationPlan,foundationMaxDays,foundationLastFriday,shootingTask,shootingLinks,scheduleRange,getWorklogText};
 init();
 </script>
 </body></html>
